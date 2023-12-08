@@ -29,7 +29,7 @@ sudo vi /etc/gdm3/custom.conf
 ```
 - Uncomment the following line
 
-![image](https://github.com/Mindgrove-Technologies/Mindgrove-Documentation/assets/110390683/7144e588-9045-4588-959a-00dced598934)
+![image](https://github.com/Mindgrove-Technologies/Mindgrove-Documentation/assets/110390683/871a71da-39c6-471b-a0d9-679a3ba796a8)
 
 - Save and Exit the file.
 - Restart the computer
