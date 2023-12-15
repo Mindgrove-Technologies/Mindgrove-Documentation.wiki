@@ -38,7 +38,8 @@ The installation GUI will be opened after running the .bin file. Click on the ne
 
 Enter the EmailID and password with which you have created the AMD account, click "download and install now" option. Then click next.
 
-![Screenshot from 2023-12-11 12-31-11](https://github.com/Mindgrove-Technologies/Mindgrove-Documentation/assets/141991925/e88c1a53-d155-4a29-b972-35311a0f5551)
+![image](https://github.com/Mindgrove-Technologies/Mindgrove-Documentation/assets/141991925/ab0ea5bf-7cc0-459b-beba-9dcc8a00f19f)
+
 
 Select Vivado on the next GUI and click next
 
