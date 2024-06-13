@@ -27,6 +27,12 @@ After filling in the details, click the download button to start downloading
 Open the Downloads directory in the terminal, give permission and run the .bin file. 
 
 ```bash
+$ sudo apt update
+$ sudo apt upgrade
+$ sudo apt install libncurses5
+$ sudo apt install libtinfo5
+$ sudo apt install libncurses5-dev libncursesw5-dev
+$ sudo apt install ncurses-compat-libs
 $ cd Downloads/
 $ chmod +x FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin
 $ sudo ./FPGAs_AdaptiveSoCs_Unified_2023.2_1013_2256_Lin64.bin
