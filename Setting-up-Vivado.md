@@ -85,6 +85,15 @@ If the vivado is not opening add the path to the bashrc
 export PATH="/tools/Xilinx/Vivado/2023.2/bin:$PATH"
 ```
 
+## To add Digilant boards into vivado installation path
+- Clone vivado_boards from [digilant repo](https://github.com/Digilent/vivado-boards.git)
+
+```bash
+$ git clone https://github.com/Digilent/vivado-boards.git
+$ cd <path_to_vivado-boards>/new
+$ cp -r board_files/ <path_to_Vivado_installation>/data/boards/
+```
+
 ## Report an issue
 
 Please use this link to log an issue with the installation process
