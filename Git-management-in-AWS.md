@@ -58,6 +58,8 @@ Please use this link to log an issue with the setup process
  
 https://github.com/Mindgrove-Technologies/Mindgrove-Documentation/issues
 
+- When permission denied errors arise, please follow the procedure mentioned in the below issue link: https://github.com/Mindgrove-Technologies/Mindgrove-Documentation/issues/1
+
 ## Visit the discussions 
 Check if the issue you are currently facing has been solved previously by visiting the discussions page.
 
