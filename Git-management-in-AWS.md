@@ -21,7 +21,7 @@ cd {REPO_NAME}
 Whenever a new clone is done, please change the user namd and email in that repo so that all the commits done will be associated with your name rather than the global user name.
 ```bash
 git config --local user.name "{NAME}"
-git config --local user.mail "{MAIL_ID}"
+git config --local user.email "{MAIL_ID}"
 ```
 
 ### General git commands to use
@@ -44,6 +44,20 @@ git checkout -b {NEW_BRANCH_NAME}
 ```bash
 git push origin {NEW_BRANCH_NAME}
 ```
+
+#### TAG IT 
+- When you are satisfied with the current state of the repo or potentially getting ready for a drop. Tag it so we can trace it.
+```bash
+git tag -a <TAG NAME> -m <Message about the TAG in double quotes>
+```
+"-a" means the tag is annotated
+
+Command Usage
+```bash
+git tag -a v1.4 -m "my version 1.4"
+```
+
+
 
 ### Branch management
 Every repository will have a **master** branch which should contain final working project of the scripts. Only once the whole sec-IoT_Prod is done, it gets merged into the **master** branch.
